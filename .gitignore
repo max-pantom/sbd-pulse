@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/.idea/
+*.iml
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.DS_Store

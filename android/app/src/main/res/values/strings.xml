@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pulse</string>
+    <string name="widget_name">Pulse Calendar</string>
+    <string name="widget_description">Live Storyboard signups, checkouts, revenue and monthly activity calendar</string>
+</resources>
