@@ -1,42 +1,37 @@
 package directory.storyboard.pulse.ui.theme
 
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-object PulseColors {
-    val Black = Color(0xFF000000)
-    val Surface = Color(0xFF0D0D10)
-    val SurfaceElevated = Color(0xFF16161B)
-    val Border = Color(0xFF222228)
-    val TextPrimary = Color(0xFFFFFFFF)
-    val TextSecondary = Color(0xFF8E8E93)
-    val TextMuted = Color(0xFF52525B)
-    val Signup = Color(0xFFFFFFFF)
-    val Checkout = Color(0xFFF59E0B)
-    val Paid = Color(0xFF22C55E)
-    val PaidSurface = Color(0xFF0D2818)
-    val CheckoutSurface = Color(0xFF2A1D08)
-    val ErrorRed = Color(0xFFEF4444)
+object PulseLight {
+    val Canvas = Color(0xFFF7F7F5)
+    val Card = Color(0xFFFFFFFF)
+    val ChipBg = Color(0xFFF1F1EE)
+    val Divider = Color(0xFFE6E6E2)
+    val TextPrimary = Color(0xFF111113)
+    val TextSecondary = Color(0xFF6E6E73)
+    val TextMuted = Color(0xFF9A9AA0)
+    val Danger = Color(0xFFDC2626)
 }
 
-private val PulseDarkScheme = darkColorScheme(
-    primary = PulseColors.TextPrimary,
-    onPrimary = PulseColors.Black,
-    background = PulseColors.Black,
-    onBackground = PulseColors.TextPrimary,
-    surface = PulseColors.Surface,
-    onSurface = PulseColors.TextPrimary,
-    surfaceVariant = PulseColors.SurfaceElevated,
-    onSurfaceVariant = PulseColors.TextSecondary,
-    outline = PulseColors.Border
+private val PulseLightScheme = lightColorScheme(
+    primary = PulseLight.TextPrimary,
+    onPrimary = Color.White,
+    background = PulseLight.Canvas,
+    onBackground = PulseLight.TextPrimary,
+    surface = PulseLight.Card,
+    onSurface = PulseLight.TextPrimary,
+    surfaceVariant = PulseLight.ChipBg,
+    onSurfaceVariant = PulseLight.TextSecondary,
+    outline = PulseLight.Divider
 )
 
 @Composable
 fun PulseTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = PulseDarkScheme,
+        colorScheme = PulseLightScheme,
         content = content
     )
 }

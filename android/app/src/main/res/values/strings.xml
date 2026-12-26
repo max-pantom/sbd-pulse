@@ -2,5 +2,5 @@
 <resources>
     <string name="app_name">Pulse</string>
     <string name="widget_name">Pulse Calendar</string>
-    <string name="widget_description">Live Storyboard signups, checkouts, revenue and monthly activity calendar</string>
+    <string name="widget_description">Personal subscription renewal calendar and upcoming charges</string>
 </resources>

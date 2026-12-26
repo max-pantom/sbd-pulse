@@ -22,8 +22,8 @@ android {
         applicationId = "directory.storyboard.pulse"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -89,15 +89,12 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
 
-    // Jetpack Glance for home-screen widgets
+    // Jetpack Glance for light-mode home-screen widgets
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.glance:glance-material3:1.1.1")
 
-    // WorkManager for 30-minute background refresh
+    // WorkManager for optional day-before renewal notifications
     implementation("androidx.work:work-runtime-ktx:2.10.0")
-
-    // EncryptedSharedPreferences for storing endpoint URL & PULSE_TOKEN
-    implementation("androidx.security:security-crypto:1.1.0-alpha06")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
